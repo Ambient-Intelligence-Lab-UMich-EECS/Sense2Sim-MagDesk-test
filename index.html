@@ -14561,7 +14561,7 @@ const FB_H2C = "https://cdn.jsdelivr.net/npm/html2canvas-pro@1.5.8/dist/html2can
 const PAGE_THUMBS = {"c1":"thumbs/c1.jpg","c2":"thumbs/c2.jpg","c3":"thumbs/c3.jpg","s1":"thumbs/s1.jpg","s2":"thumbs/s2.jpg","s3":"thumbs/s3.jpg","see":"thumbs/see.jpg","sim-real":"thumbs/sim-real.jpg"};
 // what each answer says it came from: the simulation (its repository's name, Sense2Sim-<paper>), the kit's version and
 // the kind of reader (as picked on the first page, or the default kind marked "not picked"); tools/site.mjs fills S2S_SITE
-const S2S_SITE = {"name":"Sense2Sim-MagDesk","kit":"6.0.0-alpha.86","title":"MagDesk: Interactive Tabletop Workspace based on Passive Magnetic Tracking","url":"https://ambient-intelligence-lab-umich-eecs.github.io/Sense2Sim-MagDesk/","build":"20261124T065434","opening":true};
+const S2S_SITE = {"name":"Sense2Sim-MagDesk-test","kit":"6.0.0-alpha.86","title":"MagDesk: Interactive Tabletop Workspace based on Passive Magnetic Tracking","url":"https://ambient-intelligence-lab-umich-eecs.github.io/Sense2Sim-MagDesk-test/","build":"20261124T065434","opening":true};
 const s2sSite = () => S2S_SITE.name || (location.pathname.match(/\/(Sense2Sim-[^/]+)\//) || [])[1] || document.title;
 const s2sKit = () => S2S_SITE.kit || "";
 // A reader never works on an older page than the site's (the owner, 2026-11-22: “每次进入强制刷新浏览器缓存”): as the page
